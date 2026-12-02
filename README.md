@@ -1,4 +1,4 @@
-* Lohaa Jungle Resort — Official Website
+Lohaa Jungle Resort — Official Website
 
 A fast, responsive, and SEO-optimized hospitality website built for **Lohaa Jungle Resort** (a property of **Lohaa Group Hotels**), located in **Pandulagama, Anuradhapura, Sri Lanka**.
 
