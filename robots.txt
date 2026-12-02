@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wilpattu.lohaagroup.com/sitemap.xml
