@@ -13,7 +13,7 @@
     <!-- Link to CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- Enhanced Entity-Based Local Business Schema for Google Maps & AI -->
+    <!-- Enhanced Entity-Based Local Business & Room Schema for Google Maps & AI -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -27,12 +27,19 @@
       },
       "url": "https://wilpattu.lohaagroup.com/",
       "telephone": "+94743462059",
+      "priceRange": "$$",
+      "image": [
+        "https://wilpattu.lohaagroup.com/images/garden-bungalow.jpg",
+        "https://wilpattu.lohaagroup.com/images/deluxe-outside.jpg",
+        "https://wilpattu.lohaagroup.com/images/family-outside.jpg"
+      ],
       "description": "Lohaa Jungle Resort is an eco-friendly resort in Pandulagama, Anuradhapura featuring Deluxe AC Rooms with Verandas and Spacious Family & Group AC Suites near Wilpattu National Park and Anuradhapura Sacred City.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Pandulagama",
         "addressLocality": "Anuradhapura",
         "addressRegion": "North Central Province",
+        "postalCode": "50000",
         "addressCountry": "LK"
       },
       "amenityFeature": [
@@ -40,11 +47,33 @@
         { "@type": "LocationFeatureSpecification", "name": "Free On-Site Parking", "value": true },
         { "@type": "LocationFeatureSpecification", "name": "Private Veranda", "value": true }
       ],
+      "containsPlace": [
+        {
+          "@type": "HotelRoom",
+          "name": "Deluxe AC Room with Veranda",
+          "description": "Bright air-conditioned room with 1 Double Bed and 1 Single Bed, private veranda, dressing table, attached bathroom, and garden access.",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "maxValue": 3
+          }
+        },
+        {
+          "@type": "HotelRoom",
+          "name": "Spacious Family & Group AC Suite",
+          "description": "Air-conditioned family suite accommodating up to 5 guests with 1 Double Bed, 3 Single Beds, attached private bathroom, and free parking.",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "maxValue": 5
+          }
+        }
+      ],
       "sameAs": [
-        "https://maps.google.com/?q=Lohaa+Resort+Anuradhapura"
+        "https://maps.google.com/?q=Lohaa+Resort+Anuradhapura",
+        "https://wa.me/94743462059"
       ]
     }
     </script>
+
     <!-- FAQPage Schema Markup for AI Answer Extraction -->
     <script type="application/ld+json">
     {
@@ -64,7 +93,7 @@
           "name": "What room options are available at Lohaa Jungle Resort?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We offer two air-conditioned accommodation types: the Deluxe AC Room with Veranda for couples or solo travelers, and the Spacious Family & Group AC Suite accommodating up to 5 guests with 1 double bed and 3 single beds."
+            "text": "We offer two air-conditioned accommodation types: the Deluxe AC Room with Veranda (1 double bed + 1 single bed for up to 2-3 guests), and the Spacious Family & Group AC Suite accommodating up to 5 guests with 1 double bed and 3 single beds."
           }
         },
         {
@@ -116,7 +145,7 @@
         </div>
     </section>
 
-   <!-- Rooms Section -->
+    <!-- Rooms Section -->
     <section id="rooms" class="bg-light section">
         <div class="container">
             <h2>Air-Conditioned Rooms &amp; Family Suites</h2>
@@ -176,9 +205,8 @@
                 </div>
 
             </div>
-        </div>
-    </section>
-<!-- Entity Extraction: Room Comparison Table -->
+
+            <!-- Entity Extraction: Room Comparison Table -->
             <div style="margin-top: 50px;">
                 <h3 style="text-align: center; margin-bottom: 15px;">Room &amp; Suite Comparison</h3>
                 <div class="table-responsive">
@@ -230,6 +258,9 @@
                     </table>
                 </div>
             </div>
+        </div>
+    </section>
+
     <!-- SEO Travel Guide Section -->
     <section id="guide" class="container section">
         <h2>Anuradhapura Travel Guide: Places to Visit Near Us</h2>
@@ -242,7 +273,7 @@
                 <div class="card-body">
                     <h3>1. Ruwanwelisaya &amp; Jaya Sri Maha Bodhi</h3>
                     <p>Located roughly 7 km from Lohaa Jungle Resort, visit the sacred Jaya Sri Maha Bodhi and Ruwanwelisaya stupa—best experienced during early morning or sunset hours.</p>
-<p style="margin-top: 12px;"><a href="atamasthana-pilgrim-guide.html" style="color: #2d6a4f; font-weight: 600; text-decoration: underline;">Read Atamasthana Pilgrim Guide &rarr;</a></p>
+                    <p style="margin-top: 12px;"><a href="atamasthana-pilgrim-guide.html" style="color: #2d6a4f; font-weight: 600; text-decoration: underline;">Read Atamasthana Pilgrim Guide &rarr;</a></p>
                 </div>
             </article>
 
@@ -277,7 +308,7 @@
                 <article class="card">
                     <div class="card-body">
                         <h3>What room options are available at Lohaa Jungle Resort?</h3>
-                        <p>We offer two air-conditioned accommodation types: the <strong>Deluxe AC Room with Veranda</strong> for couples or solo travelers, and the <strong>Spacious Family &amp; Group AC Suite</strong> accommodating up to 5 guests with 1 double bed and 3 single beds.</p>
+                        <p>We offer two air-conditioned accommodation types: the <strong>Deluxe AC Room with Veranda</strong> (1 double bed + 1 single bed for up to 2–3 guests), and the <strong>Spacious Family &amp; Group AC Suite</strong> accommodating up to 5 guests with 1 double bed and 3 single beds.</p>
                     </div>
                 </article>
                 <article class="card">
@@ -325,8 +356,7 @@
         </div>
     </section>
 
-    <!-- Footer -->
-   <!-- Footer with Entity NAP & Freshness Signal -->
+    <!-- Footer with Entity NAP & Freshness Signal -->
     <footer>
         <p><strong>Lohaa Jungle Resort</strong> (A property of Lohaa Group Hotels) — Pandulagama, Anuradhapura, Sri Lanka</p>
         <p>Direct Reservations &amp; WhatsApp: <a href="tel:+94743462059">+94 74 346 2059</a> | <a href="https://maps.google.com/?q=Lohaa+Resort+Anuradhapura" target="_blank">Open Location in Google Maps</a></p>
