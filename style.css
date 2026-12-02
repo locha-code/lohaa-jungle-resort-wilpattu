@@ -274,3 +274,39 @@ function switchRoomPhoto(roomId, imgPath, seoAltText, clickedBtn) {
     buttons.forEach(btn => btn.classList.remove('active'));
     clickedBtn.classList.add('active');
 }
+        /* Room Comparison Table Styling */
+.table-responsive {
+    overflow-x: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    background: #ffffff;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.comparison-table thead th {
+    background-color: #1b4332;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.comparison-table tbody tr:nth-child(even) {
+    background-color: #f8faf9;
+}
+
+.comparison-table a {
+    color: #2d6a4f;
+    font-weight: 600;
+    text-decoration: underline;
+}
