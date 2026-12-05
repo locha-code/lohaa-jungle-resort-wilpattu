@@ -1,0 +1,357 @@
+/* =========================================================
+   LOHAA JUNGLE RESORT - MOBILE-ONLY APP UI (max-width: 768px)
+   Desktop style.css එකට කිසිම බලපෑමක් නැත.
+   ========================================================= */
+
+@media only screen and (max-width: 768px) {
+
+    /* 1. මූලික සැකසුම් සහ Horizontal Scroll නැවැත්වීම */
+    html, body {
+        overflow-x: hidden;
+        font-size: 15px;
+        line-height: 1.55;
+        background-color: #f8faf9;
+    }
+
+    .container {
+        width: 100%;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .section {
+        padding: 36px 0;
+    }
+
+    h2 {
+        font-size: 1.45rem;
+        line-height: 1.25;
+        margin-bottom: 12px;
+        text-align: left;
+    }
+
+    /* 2. උඩින්ම තියෙන Header එක කුඩා කර තනි පේළියක Scroll Menu එකක් කිරීම */
+    .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 16px;
+        gap: 8px;
+        background: rgba(18, 22, 19, 0.96);
+        backdrop-filter: blur(8px);
+        box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .navbar .logo {
+        font-size: 1.2rem;
+        font-weight: 800;
+        white-space: nowrap;
+        letter-spacing: 0.5px;
+    }
+
+    .navbar .logo span {
+        font-size: 0.85rem;
+        font-weight: 500;
+        opacity: 0.85;
+    }
+
+    /* Menu links පේළි 3කට කැඩෙන එක නවත්වා අතින් එහා මෙහා කරන්න (Swipe) පුළුවන් Pill Bar එකක් කිරීම */
+    .navbar nav {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        width: 100%;
+        gap: 8px;
+        padding-bottom: 2px;
+        scrollbar-width: none; /* Firefox scrollbar hide */
+    }
+
+    .navbar nav::-webkit-scrollbar {
+        display: none; /* Chrome/Safari scrollbar hide */
+    }
+
+    .navbar nav a {
+        flex: 0 0 auto;
+        font-size: 0.82rem;
+        padding: 6px 12px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        margin: 0;
+        white-space: nowrap;
+    }
+
+    .navbar nav a.btn-small {
+        background: #2d6a4f;
+        color: #ffffff;
+        font-weight: 700;
+        padding: 6px 14px;
+    }
+
+    /* 3. Hero Banner එක Screen එකට හරියටම Fit කිරීම */
+    .hero {
+        min-height: auto;
+        padding: 32px 16px;
+        text-align: left;
+    }
+
+    .hero-content {
+        padding: 0;
+        max-width: 100%;
+    }
+
+    .hero .subtitle {
+        font-size: 0.72rem;
+        letter-spacing: 1.2px;
+        margin-bottom: 8px;
+    }
+
+    .hero h1 {
+        font-size: 1.55rem;
+        line-height: 1.25;
+        margin-bottom: 12px;
+    }
+
+    .hero .description {
+        font-size: 0.92rem;
+        line-height: 1.5;
+        margin-bottom: 20px;
+        text-align: left;
+    }
+
+    .hero .btn-primary {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 14px 20px;
+        font-size: 1rem;
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(45, 106, 79, 0.35);
+    }
+
+    /* 4. About Section එකේ පින්තූරය උඩට ගෙන ඒම සහ ඡේදය වම් පැත්තට Alignment කිරීම */
+    #about.container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #about h2 {
+        order: 1;
+    }
+
+    #about > div {
+        order: 2; /* Garden Bungalow පින්තූරය ඡේදයට උඩින් පෙන්වයි */
+        margin-bottom: 18px !important;
+        border-radius: 16px !important;
+    }
+
+    #about .section-text {
+        order: 3;
+        text-align: left;
+        font-size: 0.94rem;
+        margin-bottom: 0 !important;
+    }
+
+    /* 5. Room Cards Expedia / Airbnb වගේ App Card පෙනුමකට හැරවීම */
+    #rooms .section-text {
+        text-align: left;
+        font-size: 0.92rem;
+        margin-bottom: 20px !important;
+    }
+
+    .room-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .card {
+        border-radius: 16px;
+        overflow: hidden;
+        background: #ffffff;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        border: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .image-wrapper {
+        position: relative;
+        height: 240px;
+    }
+
+    .image-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .badge {
+        top: 12px;
+        left: 12px;
+        font-size: 0.75rem;
+        padding: 5px 10px;
+        border-radius: 8px;
+    }
+
+    /* පින්තූර මාරු කරන Buttons ටික පින්තූරය උඩම පහළින් Glass Bar එකක් ලෙස පෙන්වීම */
+    .photo-toggle {
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+        right: 10px;
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 6px;
+        padding: 6px;
+        background: rgba(0, 0, 0, 0.55);
+        backdrop-filter: blur(6px);
+        border-radius: 12px;
+        scrollbar-width: none;
+    }
+
+    .photo-toggle::-webkit-scrollbar {
+        display: none;
+    }
+
+    .toggle-btn {
+        flex: 0 0 auto;
+        font-size: 0.76rem;
+        padding: 6px 11px;
+        border-radius: 8px;
+        border: none;
+        background: rgba(255, 255, 255, 0.2);
+        color: #ffffff;
+        white-space: nowrap;
+    }
+
+    .toggle-btn.active {
+        background: #2d6a4f;
+        color: #ffffff;
+        font-weight: 700;
+    }
+
+    .card-body {
+        padding: 18px;
+        text-align: left;
+    }
+
+    .card-body h3 {
+        font-size: 1.2rem;
+        margin-bottom: 8px;
+    }
+
+    .card-body p {
+        font-size: 0.92rem;
+        color: #444;
+    }
+
+    .features {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin: 14px 0 18px;
+        font-size: 0.82rem;
+    }
+
+    .btn-outline {
+        width: 100%;
+        padding: 12px;
+        border-radius: 10px;
+        font-weight: 700;
+        font-size: 0.95rem;
+    }
+
+    /* 6. Room Comparison Table එක Phone එකෙන් ලේසියෙන් Swipe කර බැලීමට සැකසීම */
+    .table-responsive {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 12px;
+        box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+        background: #ffffff;
+    }
+
+    .comparison-table {
+        min-width: 540px;
+        font-size: 0.85rem;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+        padding: 11px 12px;
+        text-align: left;
+    }
+
+    /* පළමු තීරුව (Feature) Scroll කරද්දීත් නොසෙල්වී තබා ගැනීම */
+    .comparison-table th:first-child,
+    .comparison-table td:first-child {
+        position: sticky;
+        left: 0;
+        background: #f4f7f5;
+        z-index: 2;
+    }
+
+    /* 7. Direct WhatsApp Booking Form එක Expedia Card එකක් වගේ සැකසීම */
+    .booking-section {
+        padding: 32px 16px;
+    }
+
+    .form-container {
+        background: #ffffff;
+        padding: 22px 18px;
+        border-radius: 18px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        text-align: left;
+    }
+
+    .form-container h2 {
+        text-align: left;
+        margin-bottom: 6px;
+    }
+
+    .form-container > p {
+        font-size: 0.9rem;
+        margin-bottom: 18px;
+        color: #555;
+    }
+
+    #bookingForm label {
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 5px;
+        display: block;
+    }
+
+    /* font-size: 16px දැමීමෙන් iPhone වල Input click කළාම Screen එක Zoom වෙන එක නවතී */
+    #bookingForm input,
+    #bookingForm select {
+        font-size: 16px !important;
+        padding: 12px;
+        border-radius: 10px;
+        margin-bottom: 14px;
+        width: 100%;
+    }
+
+    #bookingForm .row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    #bookingForm .btn-primary.full-width {
+        padding: 15px;
+        font-size: 1.05rem;
+        font-weight: 700;
+        border-radius: 12px;
+        margin-top: 6px;
+    }
+
+    /* 8. Footer */
+    footer {
+        padding: 28px 16px;
+        font-size: 0.85rem;
+        line-height: 1.6;
+    }
+}
